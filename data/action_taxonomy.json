@@ -1,0 +1,146 @@
+{
+  "stages": [
+    {
+      "actions": [
+        {
+          "action_id": "orienting_to_lesson_or_activity",
+          "action_name": "orienting_to_lesson_or_activity",
+          "definition": "Framing what kind of activity, topic, or phase is happening next, including teacher setup about what students are about to learn or do, rather than naming specific mathematical givens inside the problem."
+        },
+        {
+          "action_id": "identifying_relevant_elements_and_constraints",
+          "action_name": "identifying_relevant_elements_and_constraints",
+          "definition": "Pointing out or restating key symbols, pieces, quantities, goals, rules, or structural givens so the group shares what must be tracked."
+        },
+        {
+          "action_id": "asking_for_clarification_or_explanation",
+          "action_name": "asking_for_clarification_or_explanation",
+          "definition": "Requesting clarification about the task setup, a representation, an operation, or a peer's reasoning so the group can align on understanding."
+        }
+      ],
+      "stage_definition": "Actions used to establish shared understanding of the task, lesson focus, givens, constraints, and the meaning of peers' statements before or while the group commits to a mathematical path.",
+      "stage_id": "exploring_and_understanding",
+      "stage_name": "exploring_and_understanding"
+    },
+    {
+      "actions": [
+        {
+          "action_id": "mapping_representation_to_values",
+          "action_name": "mapping_representation_to_values",
+          "definition": "Assigning numerical or relational meaning to symbols, shapes, pieces, or units based on givens and discovered relationships."
+        },
+        {
+          "action_id": "constructing_or_refining_a_representation",
+          "action_name": "constructing_or_refining_a_representation",
+          "definition": "Creating, extending, or modifying a shared drawing, list, grouping, sample case, or auxiliary visual structure to make hidden relationships visible."
+        },
+        {
+          "action_id": "proposing_a_pattern_or_structural_model",
+          "action_name": "proposing_a_pattern_or_structural_model",
+          "definition": "Suggesting a candidate pattern, grouping, equivalence, repeat unit, or structural interpretation that could organize the problem and guide solution work."
+        },
+        {
+          "action_id": "reusing_a_previous_case_or_pattern",
+          "action_name": "reusing_a_previous_case_or_pattern",
+          "definition": "Using an earlier solved example, repeated structure, or analogous case to interpret the current representation or infer the current one."
+        }
+      ],
+      "stage_definition": "Actions used to construct, interpret, and refine shared representations, patterns, and structural models that make the problem mathematically workable.",
+      "stage_id": "representing_and_formulating",
+      "stage_name": "representing_and_formulating"
+    },
+    {
+      "actions": [
+        {
+          "action_id": "proposing_a_solution_strategy",
+          "action_name": "proposing_a_solution_strategy",
+          "definition": "Suggesting a method or plan for how to solve the problem, including how to decompose it, scale from a pattern, or proceed through the next mathematical steps."
+        },
+        {
+          "action_id": "proposing_a_candidate_solution",
+          "action_name": "proposing_a_candidate_solution",
+          "definition": "Putting forward a tentative answer, value, decomposition, or completed expression for the group to consider."
+        },
+        {
+          "action_id": "decomposing_or_repartitioning_the_structure",
+          "action_name": "decomposing_or_repartitioning_the_structure",
+          "definition": "Redrawing, splitting, or grouping the representation into easier subparts to make inference or calculation more manageable."
+        },
+        {
+          "action_id": "carrying_out_a_computation_step",
+          "action_name": "carrying_out_a_computation_step",
+          "definition": "Performing or directing arithmetic or symbolic operations needed to execute the chosen strategy, including summing pattern units, dividing to find repeats, or combining known values."
+        }
+      ],
+      "stage_definition": "Actions used to choose solution methods, advance candidate answers, strategically reorganize the problem, and carry out computations.",
+      "stage_id": "planning_and_executing",
+      "stage_name": "planning_and_executing"
+    },
+    {
+      "actions": [
+        {
+          "action_id": "checking_whether_a_result_fits_constraints",
+          "action_name": "checking_whether_a_result_fits_constraints",
+          "definition": "Testing whether a proposed pattern, value, or answer is consistent with totals, fractions, repeating structure, or other task constraints."
+        },
+        {
+          "action_id": "checking_what_a_number_or_step_represents",
+          "action_name": "checking_what_a_number_or_step_represents",
+          "definition": "Asking for or providing the meaning of an intermediate number, unit, or step to ensure quantities are being interpreted consistently."
+        },
+        {
+          "action_id": "challenging_or_diagnosing_an_error",
+          "action_name": "challenging_or_diagnosing_an_error",
+          "definition": "Pointing out that a peer's idea, representation, operation, or assumption is wrong and, when possible, identifying the specific source of the problem."
+        },
+        {
+          "action_id": "revising_the_method_or_answer",
+          "action_name": "revising_the_method_or_answer",
+          "definition": "Changing the current answer, method, or shared written work after a contradiction, objection, or diagnosed error has been recognized."
+        }
+      ],
+      "stage_definition": "Actions used to evaluate whether current reasoning fits the task, interpret intermediate quantities, locate errors, and adjust the approach or answer accordingly.",
+      "stage_id": "monitoring_and_revising",
+      "stage_name": "monitoring_and_revising"
+    },
+    {
+      "actions": [
+        {
+          "action_id": "explaining_or_justifying_reasoning",
+          "action_name": "explaining_or_justifying_reasoning",
+          "definition": "Giving the rationale that connects a value, operation, representation, or method to the problem structure so others can follow why it makes sense."
+        },
+        {
+          "action_id": "presenting_group_reasoning_to_an_external_listener",
+          "action_name": "presenting_group_reasoning_to_an_external_listener",
+          "definition": "Summarizing the group's process and answer for a teacher, class, verifier, or other audience outside the immediate back-and-forth collaboration."
+        },
+        {
+          "action_id": "guiding_peer_participation_or_shared_workspace_actions",
+          "action_name": "guiding_peer_participation_or_shared_workspace_actions",
+          "definition": "Directing who should contribute next or what should be drawn, written, compared, erased, or discussed on the shared workspace."
+        },
+        {
+          "action_id": "acknowledging_or_receiving",
+          "action_name": "acknowledging_or_receiving",
+          "definition": "Briefly accepting, confirming, or showing receipt of a prior contribution without adding substantial new mathematical content, such as short backchannels or uptake moves like 'yeah,' 'okay,' 'oh,' or 'uh-huh.'"
+        }
+      ],
+      "stage_definition": "Actions used to explain and justify reasoning for others, present group work publicly, manage participation or work on the shared artifact, and handle lightweight interactional turns that support collaboration without adding substantive mathematical content.",
+      "stage_id": "communicating_and_coordinating",
+      "stage_name": "communicating_and_coordinating"
+    },
+    {
+      "actions": [
+        {
+          "action_id": "off_task_or_affective_commentary",
+          "action_name": "off_task_or_affective_commentary",
+          "definition": "Making a brief affective reaction, playful remark, joke, evaluative exclamation, or clearly off-task social comment that does not primarily advance the mathematical work or direct collaboration."
+        }
+      ],
+      "stage_definition": "Actions used for emotional reactions, playful or evaluative commentary, and clearly social or off-task remarks that recur in classroom discourse but do not directly advance the mathematical collaboration.",
+      "stage_id": "affect_and_off_task_talk",
+      "stage_name": "affect_and_off_task_talk"
+    }
+  ]
+}

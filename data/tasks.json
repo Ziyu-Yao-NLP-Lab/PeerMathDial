@@ -1,0 +1,37 @@
+[
+  {
+    "num_sessions": 5,
+    "task_id": "one_to_one_hundred",
+    "task_name": "1--100"
+  },
+  {
+    "num_sessions": 11,
+    "task_id": "one_thousand_one_pennies",
+    "task_name": "1001 Pennies"
+  },
+  {
+    "num_sessions": 9,
+    "task_id": "bakers_cake",
+    "task_name": "Baker's Cake"
+  },
+  {
+    "num_sessions": 8,
+    "task_id": "ice_cream",
+    "task_name": "Ice Cream"
+  },
+  {
+    "num_sessions": 8,
+    "task_id": "tax_collector",
+    "task_name": "Tax Collector"
+  },
+  {
+    "num_sessions": 5,
+    "task_id": "traffic_jam",
+    "task_name": "Traffic Jam"
+  },
+  {
+    "num_sessions": 9,
+    "task_id": "znorlian",
+    "task_name": "Znorlian"
+  }
+]

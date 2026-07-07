@@ -1,0 +1,21 @@
+PeerMathDial Restricted Research Data License
+
+Copyright (c) 2026 PeerMathDial authors.
+
+This dataset is released for non-commercial research and educational use only,
+subject to the data access terms approved by the project investigators and the Institutional Review Board (IRB) at George Mason University.
+
+Users may:
+- use the anonymized data for research, teaching, benchmarking, and analysis;
+- cite, describe, and report aggregate results derived from the dataset;
+- create derived annotations or models for non-commercial research use.
+
+Users may not:
+- attempt to re-identify students, teachers, classrooms, schools, or families;
+- combine the dataset with external data for re-identification;
+- redistribute modified versions that weaken anonymization;
+- use the data for commercial products or services without explicit permission.
+
+The dataset is provided "as is" without warranty. If you discover privacy issues,
+contact Ziyu Yao (ziyuyao@gmu.edu) before further redistribution.
+

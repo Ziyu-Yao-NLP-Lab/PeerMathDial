@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+
+# Internal source data that must not be committed to the release repo.
+Day*/
+clean_data/
+cleaned_data/
+student_profiles/
+Surveys.xlsx
+*mapping*
+*anonymization*
+*key*
+*.docx
+*.xlsx
+*.mp4
+*.mov
+*.wav
+*.m4a
+
